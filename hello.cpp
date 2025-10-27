@@ -12,7 +12,7 @@ int main () {
 
   // changes for part 8
 
-  // merge conflict changes 
+  // changes for main branch
                
   MyClass a(5);
   cout << a.getX() << endl;
