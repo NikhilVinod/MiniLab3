@@ -9,6 +9,8 @@ int main () {
   // Made Changes
 
   // Comment for part 7
+
+  // changes for part 8
                
   MyClass a(5);
   cout << a.getX() << endl;
