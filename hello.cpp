@@ -7,6 +7,8 @@ int main () {
   cout << "Hello World" << endl;
 
   // Made Changes
+
+  // Comment for part 7
                
   MyClass a(5);
   cout << a.getX() << endl;
